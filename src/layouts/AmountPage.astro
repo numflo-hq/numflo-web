@@ -28,7 +28,8 @@ interface Props {
 const p = Astro.props;
 const lang = "en" as const;
 const d = t(lang);
-const calcName = (d as unknown as Record<string, { heading: string }>)[p.calc]!.heading;
+// The calculator's short name (its home-page card title), since some headings are questions.
+const calcName = (d.home.cards as unknown as Record<string, { title: string }>)[p.calc]!.title;
 const url = new URL(p.own, Astro.site).href;
 const reviewed = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" }).format(
   new Date(p.reviewed),
@@ -104,7 +105,7 @@ const schema = [
           <p>
             For your own figures, use the{" "}
             <a class="text-accent underline underline-offset-4" href={path(p.calc, lang)}>
-              {calcName.toLowerCase()}
+              {/^[A-Z][a-z]/.test(calcName) ? calcName.charAt(0).toLowerCase() + calcName.slice(1) : calcName}
             </a>
             .
           </p>

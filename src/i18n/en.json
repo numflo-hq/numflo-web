@@ -75,8 +75,8 @@
       "description": "Calculate your monthly mortgage payment with property tax and insurance, total interest and a yearly repayment schedule. Free and private."
     },
     "affordability": {
-      "title": "Mortgage Affordability Calculator – How Much House? | Numflo",
-      "description": "Find out how much house you can afford from your income, debts, down payment and mortgage rate, using the debt-to-income rule."
+      "title": "How Much House Can I Afford? Mortgage Calculator | Numflo",
+      "description": "See how much house you can afford on your salary: the home price, loan and monthly payment from your income, debts, down payment and mortgage rate."
     },
     "creditCard": {
       "title": "Credit Card Payoff Calculator – Interest & Time | Numflo",
@@ -100,7 +100,7 @@
     },
     "retirement": {
       "title": "How Much Do I Need to Retire? Calculator | Numflo",
-      "description": "Estimate your retirement savings, their value in today's money and the monthly income they could give. Free, private, any currency."
+      "description": "How much do you need to retire? Estimate your savings at retirement, their value in today's money and the monthly income they could pay. Free and private."
     },
     "savings": {
       "title": "Savings Goal Calculator – Monthly Savings Needed | Numflo",
@@ -111,8 +111,8 @@
       "description": "See what things will cost in the future and how inflation reduces what your money can buy, year by year. Free and private."
     },
     "ppf": {
-      "title": "PPF Calculator – Maturity & Interest at 7.1% | Numflo",
-      "description": "Calculate your Public Provident Fund (PPF) maturity amount and interest for 15 years or with 5-year extensions. Yearly or monthly deposits."
+      "title": "PPF Calculator (Post Office & Bank) – 7.1% Interest | Numflo",
+      "description": "Calculate PPF maturity and interest at 7.1% for a Post Office or bank account, for 15 years or with 5-year extensions. Yearly or monthly deposits."
     },
     "grossNet": {
       "title": "German Salary Calculator 2026 – Gross to Net | Numflo",
@@ -127,8 +127,8 @@
       "description": "Calculate how much of your HRA is tax-exempt in FY 2026-27, including the eight cities that now get the 50% limit. Free and private."
     },
     "gratuity": {
-      "title": "Gratuity Calculator India 2026 – Amount & Tax | Numflo",
-      "description": "Calculate your gratuity with the 15/26 formula, the ₹20 lakh limit and the one-year rule for fixed-term staff. See what is tax-free."
+      "title": "Gratuity Calculator India – Formula, Amount & Tax | Numflo",
+      "description": "Gratuity formula: last drawn wages × 15 ÷ 26 × years of service. Calculate your gratuity, the ₹20 lakh limit and how much of it is tax-free."
     }
   },
   "home": {
@@ -684,8 +684,8 @@
     }
   },
   "affordability": {
-    "heading": "Home affordability calculator",
-    "lead": "Find out how much house you can afford from your income, debts and down payment.",
+    "heading": "How much house can I afford?",
+    "lead": "Mortgage affordability calculator: find the home price you can afford from your income, debts and down payment.",
     "inputs": {
       "legend": "Your finances",
       "currency": "Currency",
@@ -1244,8 +1244,8 @@
     }
   },
   "retirement": {
-    "heading": "Retirement calculator",
-    "lead": "Estimate your retirement savings and the income they could give you.",
+    "heading": "How much do I need to retire?",
+    "lead": "Retirement calculator: estimate what your savings will grow to and the income they could give you.",
     "inputs": {
       "legend": "Your plan",
       "currency": "Currency",
@@ -1532,7 +1532,7 @@
   },
   "ppf": {
     "heading": "PPF calculator",
-    "lead": "Calculate the maturity value and interest of a Public Provident Fund account.",
+    "lead": "Calculate the maturity value and interest of a Public Provident Fund account at a post office or bank.",
     "inputs": {
       "legend": "PPF details",
       "currency": "Currency",
@@ -1617,6 +1617,10 @@
         {
           "q": "What is the current PPF interest rate?",
           "a": "7.1% a year, compounded yearly. It has stayed at 7.1% since April 2020, but the government reviews it every quarter, so check the rate for the current quarter and change it in the calculator if needed."
+        },
+        {
+          "q": "Is the Post Office PPF calculator different from a bank's?",
+          "a": "No. A PPF account works the same at a post office and at any bank authorised to open one: the same 7.1% rate, deposit limits, 15-year term and tax treatment. This calculator gives the same result for both."
         },
         {
           "q": "Why does the calculator assume the same rate for every year?",
@@ -2017,7 +2021,7 @@
   },
   "gratuity": {
     "heading": "Gratuity calculator",
-    "lead": "Estimate the gratuity you receive when you leave an employer in India, and how much of it is tax-free.",
+    "lead": "Gratuity = last drawn monthly wages × 15 ÷ 26 × years of service. Estimate what you receive when you leave an employer in India, and how much is tax-free.",
     "inputs": {
       "legend": "Your service",
       "currency": "Currency",
@@ -2089,7 +2093,7 @@
       "summary": "Gratuity is a lump sum your employer pays when you resign, retire or your employment ends after long service. The law sets it at 15 days of wages for every year worked, up to ₹20 lakh. Since the new labour codes took effect on 21 November 2025, fixed-term employees qualify after one year and wages must be at least half of total pay.",
       "sections": [
         {
-          "title": "The formula",
+          "title": "Gratuity calculation formula",
           "paragraphs": [
             "Gratuity = last drawn monthly wages × 15 ÷ 26 × years of service. The 26 stands for the working days in a month, so you get 15 days of wages for each year. A part of a year longer than six months counts as a full year: 10 years and 7 months count as 11 years, 10 years and 6 months as 10.",
             "The law applies to employers with ten or more employees. Employers outside it who pay gratuity usually use 15 ÷ 30 and completed years only."

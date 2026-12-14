@@ -13,6 +13,12 @@ All notable changes to numflo.com. Versions follow [semantic versioning](https:/
 - New FAQ: "Is the Post Office PPF calculator different from a bank's?"
 - Pages for common amounts link to their calculator by its short name.
 
+### Security
+
+- `cross-spawn` 7.1.2 for three new advisories (Windows command and argument injection), and `minimatch`
+  11.0.13. Both are used only by build and test tools. Moderate advisories in `css-what` (via Astro's
+  SVG optimiser) have no fix for Astro 7 yet and do not fail the audit.
+
 ## [0.9.1] - 2026-11-20
 
 ### Security

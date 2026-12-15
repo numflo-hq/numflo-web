@@ -2,7 +2,7 @@
 
 All notable changes to numflo.com. Versions follow [semantic versioning](https://semver.org).
 
-## [0.9.2] - Unreleased
+## [0.9.2] - 2026-12-15
 
 ### Changed
 
